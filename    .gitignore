@@ -1,0 +1,12 @@
+   # secrets - NEVER upload
+   .env
+
+   # Python and editor files
+   .venv/
+   __pycache__/
+   *.pyc
+   .idea/
+   .vscode/
+
+   # zip copies of the project
+   *.zip
